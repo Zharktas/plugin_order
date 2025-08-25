@@ -1,0 +1,14 @@
+# second-js:
+#   filter: rjsmin
+#   output: ckanext-second/%(version)s-second.js
+#   contents:
+#     - js/second.js
+#   extra:
+#     preload:
+#       - base/main
+
+# second-css:
+#   filter: cssrewrite
+#   output: ckanext-second/%(version)s-second.css
+#   contents:
+#     - css/second.css

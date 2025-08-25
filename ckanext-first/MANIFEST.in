@@ -1,0 +1,6 @@
+include README.rst
+include LICENSE
+include requirements.txt
+recursive-include ckanext/first *.html *.json *.js *.less *.css *.mo *.yml
+recursive-include ckanext/first/migration *.ini *.py *.mako
+recursive-include ckanext/first/public *.*

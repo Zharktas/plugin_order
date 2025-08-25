@@ -1,0 +1,14 @@
+# first-js:
+#   filter: rjsmin
+#   output: ckanext-first/%(version)s-first.js
+#   contents:
+#     - js/first.js
+#   extra:
+#     preload:
+#       - base/main
+
+# first-css:
+#   filter: cssrewrite
+#   output: ckanext-first/%(version)s-first.css
+#   contents:
+#     - css/first.css
